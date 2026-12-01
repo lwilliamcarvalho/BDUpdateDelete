@@ -1,0 +1,140 @@
+body {
+    background-color: #FAF7F2;
+    color: #2B2A28;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin: 0px;
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 600px;
+}
+
+.container {
+    background-color: #FFFFFF;
+    width: 760px;
+    padding: 32px;
+    border: 2px solid #EDE3D3;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.card-pequeno {
+    background-color: #FFFFFF;
+    width: 380px;
+    padding: 28px;
+    border: 2px solid #EDE3D3;
+    border-radius: 12px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 28px;
+    margin-top: 0px;
+    margin-bottom: 16px;
+    color: #2B2A28;
+}
+
+h2 {
+    font-size: 20px;
+    margin-top: 20px;
+    margin-bottom: 12px;
+    color: #3F6C51;
+}
+
+p {
+    font-size: 15px;
+    margin-top: 8px;
+    margin-bottom: 12px;
+}
+
+table {
+    width: 680px;
+    margin-top: 16px;
+    margin-bottom: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #EDE3D3;
+    padding: 12px;
+    font-size: 15px;
+    text-align: center;
+}
+
+th {
+    background-color: #3F6C51;
+    color: #FFFFFF;
+}
+
+input[type="text"],
+input[type="password"],
+textarea,
+select {
+    width: 320px;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 12px;
+    border: 1px solid #B8B0A2;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    height: 100px;
+}
+
+button,
+input[type="submit"],
+input[type="button"],
+.btn-link {
+    display: inline-block;
+    background-color: #3F6C51;
+    color: #FFFFFF;
+    padding: 10px 18px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    margin-left: 4px;
+    margin-right: 4px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-perigo {
+    background-color: #B83A2D;
+}
+
+.btn-secundario {
+    background-color: #5B564C;
+}
+
+.card-item {
+    background-color: #FAF7F2;
+    border: 1px solid #EDE3D3;
+    border-radius: 8px;
+    padding: 16px;
+    margin-top: 14px;
+    margin-bottom: 14px;
+    text-align: left;
+}
+
+.alerta-esgotado {
+    color: #B83A2D;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+#mensagem {
+    margin-top: 16px;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+}

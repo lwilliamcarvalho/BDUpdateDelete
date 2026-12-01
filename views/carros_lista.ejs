@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Carros Disponíveis</title>
+    <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Carros Disponíveis</h1>
+        <a href="/gerenciar_carros" class="btn-link">Gerenciar Carros (CRUD)</a>
+        <a href="/Projects.html" class="btn-link btn-secundario">Voltar aos Projetos</a>
+
+        <% for (var i = 0; i < carros.length; i++) { %>
+            <div class="card-item">
+                <p><strong>Marca:</strong> <%= carros[i].Marca %></p>
+                <p><strong>Modelo:</strong> <%= carros[i].Modelo %></p>
+                <p><strong>Ano:</strong> <%= carros[i].Ano %></p>
+                <p><strong>Quantidade disponível:</strong> <%= carros[i].Qtde_disponivel %></p>
+
+                <% if (carros[i].Qtde_disponivel > 0) { %>
+                    <form action="/vender_carro/<%= carros[i]._id %>" method="post">
+                        <button type="submit">Vender</button>
+                    </form>
+                <% } else { %>
+                    <p class="alerta-esgotado">Esgotado</p>
+                <% } %>
+            </div>
+        <% } %>
+    </div>
+</body>
+</html>

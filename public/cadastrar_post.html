@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastrar Post</title>
+    <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+    <div class="card-pequeno">
+        <h1>Novo Post no Blog</h1>
+        <form action="/salvar_post" method="post">
+            <p>Título:<br><input type="text" name="titulo" required></p>
+            <p>Resumo:<br><input type="text" name="resumo" required></p>
+            <p>Conteúdo:<br><textarea name="conteudo" required></textarea></p>
+            <input type="submit" value="Publicar Post">
+        </form>
+        <br>
+        <a href="/blog" class="btn-link btn-secundario">Voltar ao Blog</a>
+    </div>
+</body>
+</html>

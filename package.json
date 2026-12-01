@@ -1,0 +1,27 @@
+{
+  "name": "bdupdatedelete",
+  "version": "1.0.0",
+  "description": "Trabalho finalizado",
+  "homepage": "https://github.com/lwilliamcarvalho/BDUpdateDelete#readme",
+  "bugs": {
+    "url": "https://github.com/lwilliamcarvalho/BDUpdateDelete/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lwilliamcarvalho/BDUpdateDelete.git"
+  },
+  "license": "ISC",
+  "author": "Lucas Carvalho",
+  "type": "commonjs",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "body-parser": "^2.4.0",
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "mongodb": "4.12"
+  },
+  "keywords": []
+}

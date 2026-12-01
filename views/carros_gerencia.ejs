@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Gerenciar Carros</title>
+    <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gerência de Carros</h1>
+        <a href="/carros" class="btn-link btn-secundario">Ver Listagem / Vender</a>
+        <a href="/Projects.html" class="btn-link btn-secundario">Voltar aos Projetos</a>
+
+        <h2>Cadastrar Novo Carro</h2>
+        <form action="/salvar_carro" method="post">
+            <p>Marca:<br><input type="text" name="Marca" required></p>
+            <p>Modelo:<br><input type="text" name="Modelo" required></p>
+            <p>Ano:<br><input type="text" name="Ano" required></p>
+            <p>Quantidade disponível:<br><input type="text" name="Qtde_disponivel" required></p>
+            <input type="submit" value="Cadastrar Carro">
+        </form>
+
+        <h2>Carros Cadastrados</h2>
+        <% for (var i = 0; i < carros.length; i++) { %>
+            <div class="card-item">
+                <p><strong><%= carros[i].Marca %> - <%= carros[i].Modelo %></strong> (Ano: <%= carros[i].Ano %>)</p>
+                <p><strong>Quantidade disponível:</strong> <%= carros[i].Qtde_disponivel %></p>
+                <% if (carros[i].Qtde_disponivel === 0) { %>
+                    <p class="alerta-esgotado">Esgotado</p>
+                <% } %>
+
+                <a href="/editar_carro/<%= carros[i]._id %>" class="btn-link">Atualizar</a>
+
+                <form action="/remover_carro/<%= carros[i]._id %>" method="post">
+                    <button type="submit" class="btn-perigo">Remover</button>
+                </form>
+            </div>
+        <% } %>
+    </div>
+</body>
+</html>

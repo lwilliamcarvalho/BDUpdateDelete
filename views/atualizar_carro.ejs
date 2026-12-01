@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Atualizar Carro</title>
+    <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+    <div class="card-pequeno">
+        <h1>Atualizar Carro</h1>
+        <form action="/atualizar_carro/<%= carro._id %>" method="post">
+            <p>Marca:<br><input type="text" name="Marca" value="<%= carro.Marca %>" required></p>
+            <p>Modelo:<br><input type="text" name="Modelo" value="<%= carro.Modelo %>" required></p>
+            <p>Ano:<br><input type="text" name="Ano" value="<%= carro.Ano %>" required></p>
+            <p>Quantidade disponível:<br><input type="text" name="Qtde_disponivel" value="<%= carro.Qtde_disponivel %>" required></p>
+            <input type="submit" value="Salvar Alterações">
+        </form>
+        <br>
+        <a href="/gerenciar_carros" class="btn-link btn-secundario">Cancelar</a>
+    </div>
+</body>
+</html>

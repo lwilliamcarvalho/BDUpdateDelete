@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Blog</title>
+    <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Blog</h1>
+        <a href="/cadastrar_post.html" class="btn-link">Criar Novo Post</a>
+        <a href="/Projects.html" class="btn-link btn-secundario">Voltar aos Projetos</a>
+
+        <h2>Posts Cadastrados</h2>
+        <% if (posts.length === 0) { %>
+            <p>Nenhum post cadastrado ainda.</p>
+        <% } %>
+
+        <% for (var i = 0; i < posts.length; i++) { %>
+            <div class="card-item">
+                <h3><%= posts[i].titulo %></h3>
+                <p><strong>Resumo:</strong> <%= posts[i].resumo %></p>
+                <p><%= posts[i].conteudo %></p>
+            </div>
+        <% } %>
+    </div>
+</body>
+</html>

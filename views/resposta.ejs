@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Status do Login / Cadastro</title>
+    <link rel="stylesheet" href="/estilo.css">
+</head>
+<body>
+    <div class="card-pequeno">
+        <h1>Status do Sistema</h1>
+        <p><strong>Status:</strong> <%= status %></p>
+        <% if (nome) { %>
+            <p><strong>Nome:</strong> <%= nome %></p>
+        <% } %>
+        <% if (login) { %>
+            <p><strong>Login:</strong> <%= login %></p>
+        <% } %>
+        <br>
+        <a href="/login" class="btn-link">Ir para Login</a>
+        <a href="/cadastra" class="btn-link btn-secundario">Ir para Cadastro</a>
+        <a href="/Projects.html" class="btn-link btn-secundario">Projetos</a>
+    </div>
+</body>
+</html>
