@@ -138,3 +138,15 @@ input[type="button"],
     font-size: 15px;
     font-weight: bold;
 }
+
+#canvasAnimacao {
+    width: 300px;
+    height: 300px;
+    background-color: #E6F2FA;
+    border: 2px solid #3F6C51;
+    margin-top: 12px;
+    margin-bottom: 12px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
